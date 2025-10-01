@@ -1,0 +1,1 @@
+System.register(["./index-legacy-jiZilxPu.js"],function(e,t){"use strict";var n,r;return{setters:[e=>{n=e.bN,r=e.bO}],execute:function(){e("App",n("App",{web:()=>r(()=>t.import("./web-legacy-fsVQGEO0.js"),void 0).then(e=>new e.AppWeb)}))}}});
